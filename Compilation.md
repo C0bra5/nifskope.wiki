@@ -1,4 +1,4 @@
-1. Fork the repo
+1. Fork the repo.
 2. Download the [Qt installer](https://www.qt.io/download-qt-installer)
 3. If you don't have a Qt Account, make one (click the "Sign Up" link to make one).
 4. log in to the installer.
@@ -14,7 +14,7 @@
 7. Finish the installation process
 8. Open the NifSkope.pro using Qt Creator.
 9. Set it up for MSVC 2019 64-bit (just check the box and click create project)
-10. click the hammer at the bottom left of the window and enjoy.
+10. Click the hammer at the bottom left of the window and enjoy.
 
 You can probably replace MSVC with MinGW 64-bit, but it doesn't compile when I do it so IDK. Have fun figuring out why!
 
